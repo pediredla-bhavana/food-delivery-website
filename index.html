@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bhavana Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div class="left">
+    <h1>🍔 Food Delivery</h1>
+    <p>Delicious food at your doorstep</p>
+  </div>
+
+  <div class="center">
+    <div class="auth-buttons">
+      <a href="login.html" id="loginBtn">Login</a>
+      <a href="signup.html" id="signupBtn">Signup</a>
+      <button id="logoutBtn" style="display:none;">Logout</button>
+      <a href="orders.html" class="orders-btn">My Orders</a>
+    </div>
+
+    <div class="address-section">
+      <span id="addressText">📍 No address added</span>
+      <button id="addAddressBtn">Add Address</button>
+    </div>
+  </div>
+
+  <div class="right">
+  <a href="cart.html">🛒 Cart: <span id="cartCount">0</span></a>
+</div>
+
+</header>
+
+<nav class="category-nav">
+  <button onclick="scrollToCategory('starters')">Starters</button>
+  <button onclick="scrollToCategory('biriyani')">Biriyani</button>
+  <button onclick="scrollToCategory('desserts')">Desserts</button>
+  <button onclick="scrollToCategory('cakes')">Cakes</button>
+  <button onclick="scrollToCategory('icecreams')">Ice Creams</button>
+  <button onclick="scrollToCategory('shakes')">Shakes</button>
+  <button onclick="scrollToCategory('sandwiches')">Sandwiches</button>
+  <button onclick="scrollToCategory('momos')">Momos</button>
+  <button onclick="scrollToCategory('chinese')">Chinese</button>
+  <button onclick="scrollToCategory('kfc')">KFC</button>
+</nav>
+
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Search food..." onkeyup="searchFood()">
+</div>
+
+<section id="foodContainer" class="food-container"></section>
+
+<!-- ✅ SCRIPT ORDER IS CRITICAL -->
+<script src="auth.js"></script>
+<script src="cart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
